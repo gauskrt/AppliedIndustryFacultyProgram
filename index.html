@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Applied Industry Faculty Program</title>
+<style>
+body {font-family: Arial, sans-serif; background:#e0e0e0; margin:0;}
+.container {max-width:1100px;margin:auto;padding:20px;}
+.card {
+ background:#e0e0e0;border-radius:20px;
+ box-shadow:8px 8px 16px #bebebe,-8px -8px 16px #fff;
+ padding:25px;margin-bottom:20px;line-height:1.6;
+}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;margin-bottom:15px;}
+.tab{
+ margin:5px;padding:12px 18px;border-radius:12px;cursor:pointer;
+ box-shadow:4px 4px 8px #bebebe,-4px -4px 8px #fff;font-weight:bold;
+}
+.tab.active{background:#d1d1d1;}
+.content{display:none;}
+.content.active{display:block;}
+.diagram{
+ margin-top:25px;padding:25px;border-radius:15px;
+ box-shadow: inset 4px 4px 8px #bebebe, inset -4px -4px 8px #fff;
+ text-align:center;font-weight:bold;
+}
+.section-title {margin-top:20px;font-size:18px;font-weight:bold;}
+ul {padding-left:20px;}
+@media(max-width:600px){.tabs{flex-direction:column;}}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1 style="text-align: center">Applied Industry Faculty Program (AIFP)</h1>
+<p style="text-align:center;">Rebuilding the Interface Between Industry and Academia</p>
+
+<div class="tabs">
+<div class="tab active" onclick="showTab(0)">Problem</div>
+<div class="tab" onclick="showTab(1)">PoP</div>
+<div class="tab" onclick="showTab(2)">Gaps</div>
+<div class="tab" onclick="showTab(3)">AIFP</div>
+<div class="tab" onclick="showTab(4)">Innovations</div>
+<div class="tab" onclick="showTab(5)">Roles</div>
+<div class="tab" onclick="showTab(6)">Validation</div>
+<div class="tab" onclick="showTab(7)">System</div>
+<div class="tab" onclick="showTab(8)">Insight</div>
+</div>
+
+<div class="card content active">
+<h2>The Core Problem</h2>
+<p>Knowledge is the ability to act effectively in real-world conditions. Current systems optimize for information, not capability.</p>
+
+<ul>
+<li>Graduates lack system-level understanding</li>
+<li>Learning lacks real-world feedback</li>
+<li>Industry and academia remain disconnected</li>
+</ul>
+
+<p><b>Failure Pattern:</b> Theory → No Application → No Feedback → No Skill</p>
+
+<div class="diagram">
+REAL WORK ↔ LEARNING SYSTEM (Broken Interface)
+</div>
+</div>
+
+<div class="card content">
+<h2>Existing Solution: Professor of Practice</h2>
+<p>Introduced under NEP 2020 to bring industry into academia.</p>
+
+<ul>
+<li>Industry experts allowed to teach</li>
+<li>No PhD requirement</li>
+<li>Encourages collaboration</li>
+</ul>
+
+<p>Intent is correct. Execution is incomplete.</p>
+</div>
+
+<div class="card content">
+<h2>Where PoP Falls Short</h2>
+
+<ul>
+<li>No centralized expert discovery</li>
+<li>Committee-heavy validation</li>
+<li>Undefined engagement structure</li>
+<li>No continuity of knowledge</li>
+<li>Weak incentives</li>
+<li>No execution support</li>
+</ul>
+
+<p><b>Root Cause:</b> Policy exists, operational infrastructure missing.</p>
+</div>
+
+<div class="card content">
+<h2>The AIFP Approach</h2>
+
+<p>AIFP treats this as a systems engineering problem.</p>
+
+<p><b>Principles:</b></p>
+<ul>
+<li>Align incentives</li>
+<li>Reduce friction</li>
+<li>Enable measurable outcomes</li>
+</ul>
+
+<div class="diagram">
+Industry → Knowledge → Application → Students → Industry
+</div>
+
+<p>This creates a closed-loop learning system.</p>
+</div>
+
+<div class="card content">
+<h2>Key Innovations</h2>
+
+<ul>
+<li>Role differentiation</li>
+<li>Interface execution layer</li>
+<li>Decoupled validation model</li>
+<li>Outcome-based measurement</li>
+</ul>
+
+<p>Focus shifts from activity to outcomes.</p>
+</div>
+
+<div class="card content">
+<h2>Roles & Responsibilities</h2>
+
+<div class="section-title">Industry Professor</div>
+<p>Provides strategic real-world knowledge.</p>
+
+<div class="section-title">Innovation Fellow</div>
+<p>Drives experimentation and innovation.</p>
+
+<div class="section-title">Systems Mentor</div>
+<p>Guides execution and skill development.</p>
+
+<div class="section-title">Industry Integration Associate</div>
+<p>Critical interface translating knowledge into execution and ensuring continuity.</p>
+
+<div class="diagram">
+Thinking → Translation → Execution → Feedback
+</div>
+</div>
+
+<div class="card content">
+<h2>Validation Model</h2>
+
+<ul>
+<li>Self Declaration</li>
+<li>Institutional Validation</li>
+<li>Network Validation (Reality)</li>
+</ul>
+
+<p>Reality becomes the ultimate validator.</p>
+
+<div class="diagram">
+Reality = Final Validator
+</div>
+</div>
+
+<div class="card content">
+<h2>System Operation</h2>
+
+<div class="diagram">
+Expert → Platform → University → Students → Output → Feedback → Reputation
+</div>
+
+<p><b>Measured by:</b></p>
+<ul>
+<li>Real-world capability</li>
+<li>Problem-solving ability</li>
+<li>Quality of outputs</li>
+</ul>
+</div>
+
+<div class="card content">
+<h2>Final Insight</h2>
+
+<p>This is not a teaching system. It is a capability formation system.</p>
+
+<div class="diagram">
+Graduate → Practitioner
+</div>
+</div>
+
+</div>
+
+<script>
+function showTab(i){
+let tabs=document.querySelectorAll('.tab');
+let contents=document.querySelectorAll('.content');
+tabs.forEach((t,idx)=>{t.classList.toggle('active',idx===i)});
+contents.forEach((c,idx)=>{c.classList.toggle('active',idx===i)});
+}
+</script>
+
+<footer>
+    <p style="text-align: center">&copy; 2026 Gauravs mind!!</p>
+</footer>
+</body>
+</html>
